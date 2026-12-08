@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F172A"
+    android:orientation="vertical">
+
+    <!-- Top Viewer Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1B4965"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="10dp">
+
+        <TextView
+            android:id="@+id/tvDocTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="Document Viewer"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDocClose"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="#DC2626"
+            android:text="Close"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Viewer Canvas -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:id="@+id/ivDocImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="Full-Screen KYC Document"
+            android:scaleType="fitCenter" />
+
+        <ProgressBar
+            android:id="@+id/progressDoc"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:layout_gravity="center"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tvDocError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="24dp"
+            android:textColor="#FCA5A5"
+            android:textSize="14sp"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- Image Controls (Zoom / Rotate) -->
+    <LinearLayout
+        android:id="@+id/barImageTools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E293B"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <Button android:id="@+id/btnZoomOut" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="6dp" android:text="- Zoom" android:textSize="12sp" />
+        <Button android:id="@+id/btnZoomIn" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="6dp" android:text="+ Zoom" android:textSize="12sp" />
+        <Button android:id="@+id/btnRotate" android:layout_width="wrap_content" android:layout_height="40dp" android:layout_marginEnd="6dp" android:text="Rotate 90" android:textSize="12sp" />
+        <Button android:id="@+id/btnReset" android:layout_width="wrap_content" android:layout_height="40dp" android:text="Reset" android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- PDF Page Navigation Controls -->
+    <LinearLayout
+        android:id="@+id/barPdfTools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E293B"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:visibility="gone">
+
+        <Button android:id="@+id/btnPdfPrev" android:layout_width="wrap_content" android:layout_height="40dp" android:text="Prev" android:textSize="12sp" />
+        <TextView android:id="@+id/tvPdfPage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="18dp" android:text="1 / 1" android:textColor="#FFFFFF" android:textStyle="bold" />
+        <Button android:id="@+id/btnPdfNext" android:layout_width="wrap_content" android:layout_height="40dp" android:text="Next" android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

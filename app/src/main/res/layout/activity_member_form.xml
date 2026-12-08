@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvFormTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="Add Member"
+            android:textColor="@color/aavin_navy"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText android:id="@+id/etMemCode" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Member Code (MEM.CODE) *" android:inputType="text" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etRegDate" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Reg Date (YYYY-MM-DD)" android:inputType="date" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etName" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Member Full Name *" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etFatherName" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Father / Husband Name" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etMobile" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Mobile Number" android:inputType="phone" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:orientation="horizontal">
+            <Spinner android:id="@+id/spGender" android:layout_width="0dp" android:layout_height="46dp" android:layout_marginEnd="4dp" android:layout_weight="1" android:background="@drawable/bg_input" />
+            <Spinner android:id="@+id/spAnimal" android:layout_width="0dp" android:layout_height="46dp" android:layout_marginStart="4dp" android:layout_weight="1" android:background="@drawable/bg_input" />
+        </LinearLayout>
+
+        <EditText android:id="@+id/etAadhar" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Aadhaar Number" android:inputType="number" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etPan" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="PAN Card Number" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etRation" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Ration Card Number" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etBankName" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Bank Name" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etAccNo" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Account Number" android:inputType="text" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etIfsc" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="IFSC Code" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+        <EditText android:id="@+id/etBranch" android:layout_width="match_parent" android:layout_height="46dp" android:layout_marginBottom="8dp" android:background="@drawable/bg_input" android:hint="Branch Name" android:inputType="textCapCharacters" android:textColor="@color/text_dark" android:textColorHint="@color/text_muted" android:textSize="14sp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="8dp" android:text="KYC Scans (Camera / Upload + Crop + Preview)" android:textColor="@color/aavin_navy" android:textSize="14sp" android:textStyle="bold" />
+        
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+                <ImageView android:id="@+id/ivPrev_photo" android:layout_width="48dp" android:layout_height="48dp" android:background="#E2E8F0" android:contentDescription="Passport Photo" android:scaleType="centerCrop" android:src="@mipmap/ic_launcher" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Passport Photo" android:textColor="@color/text_dark" android:textSize="13sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvStatus_photo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not attached" android:textColor="@color/text_muted" android:textSize="11.5sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnCam_photo" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginEnd="4dp" android:backgroundTint="@color/aavin_teal" android:text="Camera" android:textColor="#FFFFFF" android:textSize="11sp" />
+                <Button android:id="@+id/btnUp_photo" android:layout_width="wrap_content" android:layout_height="38dp" android:backgroundTint="@color/aavin_navy" android:text="Upload" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+                <ImageView android:id="@+id/ivPrev_aadhar" android:layout_width="48dp" android:layout_height="48dp" android:background="#E2E8F0" android:contentDescription="Aadhaar Card" android:scaleType="centerCrop" android:src="@mipmap/ic_launcher" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aadhaar Card" android:textColor="@color/text_dark" android:textSize="13sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvStatus_aadhar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not attached" android:textColor="@color/text_muted" android:textSize="11.5sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnCam_aadhar" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginEnd="4dp" android:backgroundTint="@color/aavin_teal" android:text="Camera" android:textColor="#FFFFFF" android:textSize="11sp" />
+                <Button android:id="@+id/btnUp_aadhar" android:layout_width="wrap_content" android:layout_height="38dp" android:backgroundTint="@color/aavin_navy" android:text="Upload" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+                <ImageView android:id="@+id/ivPrev_pan" android:layout_width="48dp" android:layout_height="48dp" android:background="#E2E8F0" android:contentDescription="PAN Card" android:scaleType="centerCrop" android:src="@mipmap/ic_launcher" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PAN Card" android:textColor="@color/text_dark" android:textSize="13sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvStatus_pan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not attached" android:textColor="@color/text_muted" android:textSize="11.5sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnCam_pan" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginEnd="4dp" android:backgroundTint="@color/aavin_teal" android:text="Camera" android:textColor="#FFFFFF" android:textSize="11sp" />
+                <Button android:id="@+id/btnUp_pan" android:layout_width="wrap_content" android:layout_height="38dp" android:backgroundTint="@color/aavin_navy" android:text="Upload" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+                <ImageView android:id="@+id/ivPrev_ration" android:layout_width="48dp" android:layout_height="48dp" android:background="#E2E8F0" android:contentDescription="Ration Card" android:scaleType="centerCrop" android:src="@mipmap/ic_launcher" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ration Card" android:textColor="@color/text_dark" android:textSize="13sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvStatus_ration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not attached" android:textColor="@color/text_muted" android:textSize="11.5sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnCam_ration" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginEnd="4dp" android:backgroundTint="@color/aavin_teal" android:text="Camera" android:textColor="#FFFFFF" android:textSize="11sp" />
+                <Button android:id="@+id/btnUp_ration" android:layout_width="wrap_content" android:layout_height="38dp" android:backgroundTint="@color/aavin_navy" android:text="Upload" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        
+        <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="10dp">
+                <ImageView android:id="@+id/ivPrev_passbook" android:layout_width="48dp" android:layout_height="48dp" android:background="#E2E8F0" android:contentDescription="Bank Passbook" android:scaleType="centerCrop" android:src="@mipmap/ic_launcher" />
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="10dp" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bank Passbook" android:textColor="@color/text_dark" android:textSize="13sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvStatus_passbook" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Not attached" android:textColor="@color/text_muted" android:textSize="11.5sp" />
+                </LinearLayout>
+                <Button android:id="@+id/btnCam_passbook" android:layout_width="wrap_content" android:layout_height="38dp" android:layout_marginEnd="4dp" android:backgroundTint="@color/aavin_teal" android:text="Camera" android:textColor="#FFFFFF" android:textSize="11sp" />
+                <Button android:id="@+id/btnUp_passbook" android:layout_width="wrap_content" android:layout_height="38dp" android:backgroundTint="@color/aavin_navy" android:text="Upload" android:textColor="#FFFFFF" android:textSize="11sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveMember"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Save Member"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/aavin_navy"
+            app:cornerRadius="10dp" />
+
+        <ProgressBar
+            android:id="@+id/progressSave"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,107 @@
+package `in`.co.smitpark.aavinmms.data
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import `in`.co.smitpark.aavinmms.model.Member
+
+@Entity(tableName = "cached_members")
+data class MemberEntity(
+    @PrimaryKey val memCode: String,
+    val encId: String,
+    val regDate: String,
+    val animalType: String,
+    val gender: String,
+    val name: String,
+    val fatherName: String,
+    val panCardNo: String,
+    val rationCardNo: String,
+    val aadharNo: String,
+    val mobileNo: String,
+    val bankName: String,
+    val accNo: String,
+    val ifsc: String,
+    val branchName: String,
+    val photoHas: Boolean,
+    val aadharDocHas: Boolean,
+    val panDocHas: Boolean,
+    val rationDocHas: Boolean,
+    val passbookDocHas: Boolean,
+    val photoUrl: String,
+    val aadharDocUrl: String,
+    val aadharDocType: String,
+    val panDocUrl: String,
+    val panDocType: String,
+    val rationDocUrl: String,
+    val rationDocType: String,
+    val passbookDocUrl: String,
+    val passbookDocType: String,
+    val kycComplete: Boolean
+) {
+    fun toModel() = Member(
+        encId = encId,
+        memCode = memCode,
+        regDate = regDate,
+        animalType = animalType,
+        gender = gender,
+        name = name,
+        fatherName = fatherName,
+        panCardNo = panCardNo,
+        rationCardNo = rationCardNo,
+        aadharNo = aadharNo,
+        mobileNo = mobileNo,
+        bankName = bankName,
+        accNo = accNo,
+        ifsc = ifsc,
+        branchName = branchName,
+        photoHas = photoHas,
+        aadharDocHas = aadharDocHas,
+        panDocHas = panDocHas,
+        rationDocHas = rationDocHas,
+        passbookDocHas = passbookDocHas,
+        photoUrl = photoUrl,
+        aadharDocUrl = aadharDocUrl,
+        aadharDocType = aadharDocType,
+        panDocUrl = panDocUrl,
+        panDocType = panDocType,
+        rationDocUrl = rationDocUrl,
+        rationDocType = rationDocType,
+        passbookDocUrl = passbookDocUrl,
+        passbookDocType = passbookDocType,
+        kycComplete = kycComplete
+    )
+
+    companion object {
+        fun fromModel(m: Member) = MemberEntity(
+            memCode = m.memCode,
+            encId = m.encId,
+            regDate = m.regDate,
+            animalType = m.animalType,
+            gender = m.gender,
+            name = m.name,
+            fatherName = m.fatherName,
+            panCardNo = m.panCardNo,
+            rationCardNo = m.rationCardNo,
+            aadharNo = m.aadharNo,
+            mobileNo = m.mobileNo,
+            bankName = m.bankName,
+            accNo = m.accNo,
+            ifsc = m.ifsc,
+            branchName = m.branchName,
+            photoHas = m.photoHas,
+            aadharDocHas = m.aadharDocHas,
+            panDocHas = m.panDocHas,
+            rationDocHas = m.rationDocHas,
+            passbookDocHas = m.passbookDocHas,
+            photoUrl = m.photoUrl,
+            aadharDocUrl = m.aadharDocUrl,
+            aadharDocType = m.aadharDocType,
+            panDocUrl = m.panDocUrl,
+            panDocType = m.panDocType,
+            rationDocUrl = m.rationDocUrl,
+            rationDocType = m.rationDocType,
+            passbookDocUrl = m.passbookDocUrl,
+            passbookDocType = m.passbookDocType,
+            kycComplete = m.kycComplete
+        )
+    }
+}
